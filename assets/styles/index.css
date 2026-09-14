@@ -264,8 +264,7 @@ nav .navContainer ul li a:hover {
 .hero-section img {
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   display: block;
   animation: zoomAuto 15s infinite ease-in-out;
 }
@@ -359,7 +358,7 @@ nav .navContainer ul li a:hover {
   transition: background-color 0.3s ease;
 }
 .hero-section .hero-content .cta-buttons .btn-cta:hover {
-  background-color: rgb(254, 183.3756097561, 0);
+  background-color: rgb(99.6078431373%, 71.9120038259%, 0%);
 }
 .hero-section .hero-content .cta-buttons .btn-cta.secondary {
   background-color: transparent;
@@ -453,8 +452,7 @@ nav .navContainer ul li a:hover {
 @media (min-width: 900px) {
   .contenu-principal .image-section img {
     max-height: 500px; /* Ajuste la valeur selon ton besoin */
-    -o-object-fit: cover;
-       object-fit: cover; /* Optionnel : pour couper l'image si elle dépasse */
+    object-fit: cover; /* Optionnel : pour couper l'image si elle dépasse */
   }
 }
 
@@ -530,8 +528,7 @@ nav .navContainer ul li a:hover {
 .a-propos-et-services .photo-presentation img {
   width: 100%;
   height: 350px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: transform 0.3s ease;
 }
 .a-propos-et-services .photo-presentation img:hover {
@@ -618,8 +615,7 @@ nav .navContainer ul li a:hover {
 .a-propos-et-services .photo-prestations img {
   width: 100%;
   height: 350px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: transform 0.5s ease;
 }
 .a-propos-et-services .photo-prestations img:hover {
@@ -807,10 +803,8 @@ nav .navContainer ul li a:hover {
   height: 220px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   margin: 1.2rem 0;
   transition: box-shadow 0.3s;
 }
@@ -827,10 +821,8 @@ nav .navContainer ul li a:hover {
   height: 320px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   transition: box-shadow 0.3s;
 }
 .massif-section .massif-gallery .massif-photo:hover {
@@ -850,10 +842,8 @@ nav .navContainer ul li a:hover {
     height: 250px;
     border-radius: 14px;
     box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-    -o-object-fit: cover;
-       object-fit: cover;
-    -o-object-position: center;
-       object-position: center;
+    object-fit: cover;
+    object-position: center;
     margin: 1.2rem 0;
     transition: box-shadow 0.3s;
   }
@@ -956,10 +946,8 @@ nav .navContainer ul li a:hover {
   height: 220px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   margin: 1.2rem 0;
   transition: box-shadow 0.3s;
 }
@@ -976,10 +964,8 @@ nav .navContainer ul li a:hover {
   height: 320px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   transition: box-shadow 0.3s;
 }
 .haie-section .haie-gallery .haie-photo:hover {
@@ -999,10 +985,8 @@ nav .navContainer ul li a:hover {
     height: 250px;
     border-radius: 14px;
     box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-    -o-object-fit: cover;
-       object-fit: cover;
-    -o-object-position: center;
-       object-position: center;
+    object-fit: cover;
+    object-position: center;
     margin: 1.2rem 0;
     transition: box-shadow 0.3s;
   }
@@ -1077,10 +1061,8 @@ nav .navContainer ul li a:hover {
   height: 220px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   margin: 1.2rem 0;
   transition: box-shadow 0.3s;
 }
@@ -1097,10 +1079,8 @@ nav .navContainer ul li a:hover {
   height: 320px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   transition: box-shadow 0.3s;
 }
 .entretien-section .entretien-gallery .entretien-photo:hover {
@@ -1120,10 +1100,8 @@ nav .navContainer ul li a:hover {
     height: 250px;
     border-radius: 14px;
     box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-    -o-object-fit: cover;
-       object-fit: cover;
-    -o-object-position: center;
-       object-position: center;
+    object-fit: cover;
+    object-position: center;
     margin: 1.2rem 0;
     transition: box-shadow 0.3s;
   }
@@ -1186,10 +1164,8 @@ nav .navContainer ul li a:hover {
   height: 220px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   margin: 1.2rem 0;
   transition: box-shadow 0.3s;
 }
@@ -1206,10 +1182,8 @@ nav .navContainer ul li a:hover {
   height: 320px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: cover;
+  object-position: center;
   transition: box-shadow 0.3s;
 }
 .renovation-section .renovation-gallery .renovation-photo:hover {
@@ -1229,10 +1203,8 @@ nav .navContainer ul li a:hover {
     height: 250px;
     border-radius: 14px;
     box-shadow: 0 4px 16px rgba(46, 125, 50, 0.13);
-    -o-object-fit: cover;
-       object-fit: cover;
-    -o-object-position: center;
-       object-position: center;
+    object-fit: cover;
+    object-position: center;
     margin: 1.2rem 0;
     transition: box-shadow 0.3s;
   }
@@ -1269,6 +1241,13 @@ nav .navContainer ul li a:hover {
   animation-delay: 0.3s;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
 .contact-section {
   padding: 4rem 0;
   background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
@@ -1531,9 +1510,7 @@ nav .navContainer ul li a:hover {
   text-decoration: none;
   margin: 0 10px;
   font-weight: 600;
-  transition: -webkit-text-decoration 0.3s ease;
   transition: text-decoration 0.3s ease;
-  transition: text-decoration 0.3s ease, -webkit-text-decoration 0.3s ease;
 }
 .footer .footer-legal a:hover, .footer .footer-legal a:focus {
   text-decoration: underline;
@@ -1656,10 +1633,8 @@ nav .navContainer ul li a:hover {
   height: 120px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(37, 119, 152, 0.1);
-  -o-object-fit: contain;
-     object-fit: contain;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: contain;
+  object-position: center;
   margin: 1.2rem auto;
   transition: box-shadow 0.3s;
   background: #fff;
@@ -1677,10 +1652,8 @@ nav .navContainer ul li a:hover {
   height: 180px;
   border-radius: 14px;
   box-shadow: 0 4px 16px rgba(37, 119, 152, 0.13);
-  -o-object-fit: contain;
-     object-fit: contain;
-  -o-object-position: center;
-     object-position: center;
+  object-fit: contain;
+  object-position: center;
   background: #fff;
   transition: box-shadow 0.3s;
 }
@@ -1700,10 +1673,8 @@ nav .navContainer ul li a:hover {
     height: 150px;
     border-radius: 14px;
     box-shadow: 0 4px 16px rgba(37, 119, 152, 0.1);
-    -o-object-fit: contain;
-       object-fit: contain;
-    -o-object-position: center;
-       object-position: center;
+    object-fit: contain;
+    object-position: center;
     margin: 1.2rem auto;
   }
   .credit-section .credit-gallery .credit-logo {
@@ -1856,8 +1827,7 @@ a:hover, a:focus {
 .carousel .carousel-item img {
   width: 100%;
   height: 250px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   display: block;
 }
 @media (min-width: 768px) {
@@ -2009,8 +1979,7 @@ a:hover, a:focus {
   width: 100%;
   max-width: 420px;
   height: 320px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: 12px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -2041,4 +2010,238 @@ a:hover, a:focus {
     max-width: 100%;
     height: 220px;
   }
-}/*# sourceMappingURL=index.css.map */
+}
+.services-intro {
+  padding: 3rem 1rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+.services-intro h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 2rem;
+  color: #2e7d32;
+}
+.services-intro ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+.services-intro li {
+  margin: 0;
+}
+.services-intro a {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 30px;
+  background: white;
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+  border: 1px solid #2e7d32;
+  transition: all 0.3s ease;
+}
+.services-intro a:hover {
+  background: #2e7d32;
+  color: white;
+  transform: translateY(-2px);
+}
+.services-intro {
+  /* MOBILE */
+}
+@media (max-width: 768px) {
+  .services-intro ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .services-intro a {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+}
+
+.realisations-page {
+  padding-bottom: 4rem;
+}
+
+.realisations-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 1rem;
+  text-align: center;
+}
+.realisations-intro h1 {
+  font-family: PlayfairDisplay, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 100;
+  color: #747474;
+  margin-bottom: 1rem;
+}
+.realisations-intro p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: rgb(56, 45, 94);
+}
+
+.realisations-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem 1rem 2rem;
+}
+.realisations-filters button {
+  border: 2px solid #C0D047;
+  background: white;
+  color: rgb(56, 45, 94);
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.realisations-filters button:hover, .realisations-filters button.active {
+  background: #C0D047;
+  color: white;
+}
+
+.realisations-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+@media (min-width: 640px) {
+  .realisations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .realisations-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.realisation-card {
+  background: #f8faf6;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(46, 125, 50, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.realisation-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(46, 125, 50, 0.15);
+}
+.realisation-card__media {
+  margin: 0;
+  overflow: hidden;
+}
+.realisation-card__media img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+  transition: transform 0.35s ease;
+}
+.realisation-card__media img:hover {
+  transform: scale(1.04);
+}
+.realisation-card__body {
+  padding: 1.25rem 1.35rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.realisation-card__category {
+  display: inline-block;
+  align-self: flex-start;
+  background: #C0D047;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+.realisation-card__title {
+  font-family: PlayfairDisplay, serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+.realisation-card__location {
+  font-size: 0.9rem;
+  color: #747474;
+  margin-bottom: 0.75rem;
+}
+.realisation-card__location i {
+  color: #C0D047;
+  margin-right: 0.35rem;
+}
+.realisation-card__description {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: rgb(56, 45, 94);
+  flex: 1;
+}
+
+.realisations-cta {
+  text-align: center;
+  padding: 2rem 1.5rem 4rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.realisations-cta h2 {
+  font-family: PlayfairDisplay, serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #747474;
+  font-weight: 100;
+  margin-bottom: 1rem;
+}
+.realisations-cta p {
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+.realisations-cta .btn-devis {
+  display: inline-block;
+  background: #C0D047;
+  color: white;
+  padding: 0.85rem 1.75rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.25s ease;
+}
+.realisations-cta .btn-devis:hover {
+  background: rgb(67.935828877%, 74.4059078177%, 19.0058568882%);
+  color: white;
+}
+
+.realisations-guide {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  padding: 1rem 1.5rem;
+  background: #fffbea;
+  border-left: 4px solid rgb(255, 198, 50);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgb(56, 45, 94);
+}
+.realisations-guide strong {
+  color: #2e7d32;
+}
+
+/*# sourceMappingURL=index.css.map */

@@ -136,7 +136,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // ----------- massif section ----------------------
         // Optionnel : agrandir l'image au clic (lightbox basique)
-document.querySelectorAll('.massif-photo, .renovation-photo, .haie-photo, .entretien-photo').forEach(img => {
+document.querySelectorAll('.massif-photo, .renovation-photo, .haie-photo, .entretien-photo, .realisation-photo').forEach(img => {
   img.addEventListener('click', () => {
     const overlay = document.createElement('div');
     overlay.style = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.7);display:flex;align-items:center;justify-content:center;z-index:1000;';
@@ -149,7 +149,8 @@ document.querySelectorAll('.massif-photo, .renovation-photo, .haie-photo, .entre
   });
 });
 
-document.getElementById('contactForm').addEventListener('submit', function(e) {
+const contactForm = document.getElementById('contactForm');
+if (contactForm) contactForm.addEventListener('submit', function(e) {
     e.preventDefault();
 
     const submitBtn = document.querySelector('.submit-btn');
@@ -220,7 +221,11 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
 document.addEventListener('DOMContentLoaded', () => {
 
   const track = document.querySelector('.carousel-track');
+  if (!track) return;
+
   const items = Array.from(document.querySelectorAll('.carousel-item'));
+  if (items.length === 0) return;
+
   const nextBtn = document.querySelector('.carousel-arrow.right');
   const prevBtn = document.querySelector('.carousel-arrow.left');
   const dotsContainer = document.querySelector('.carousel-dots');
@@ -368,7 +373,23 @@ document.addEventListener('DOMContentLoaded', () => {
 // // init
 // setPosition(false);
 
+// ----------- Filtres page réalisations ----------------------
+document.querySelectorAll('.realisation-filter').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter;
+
+    document.querySelectorAll('.realisation-filter').forEach((b) => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('.realisation-card').forEach((card) => {
+      const match = filter === 'all' || card.dataset.category === filter;
+      card.style.display = match ? '' : 'none';
+    });
+  });
+});
+
 // Changement auto de la date (copyright)
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 

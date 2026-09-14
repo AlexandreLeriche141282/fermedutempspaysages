@@ -23,6 +23,14 @@
   &:nth-child(3) { animation-delay: 0.3s; }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
 // Section Contact
 .contact-section {
   padding: 4rem 0;
