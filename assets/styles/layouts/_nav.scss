@@ -149,9 +149,16 @@ nav {
 
         li {
           margin: 15px 0;
+          width: min(100%, 22rem);
+          text-align: center;
 
           a {
+            display: inline-block;
+            max-width: 100%;
             font-size: 20px;
+            line-height: 1.35;
+            letter-spacing: 1px;
+            text-align: center;
             opacity: 0;
             transform: translateY(30px);
             transition: all 0.5s ease;
@@ -163,7 +170,7 @@ nav {
           transform: translateY(0);
         }
 
-        @for $i from 1 through 10 {
+        @for $i from 1 through 12 {
           li:nth-child(#{$i}) a {
             transition-delay: $i * 0.1s;
           }
