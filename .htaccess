@@ -1,0 +1,38 @@
+# Agent-friendly: Link headers + Markdown alternates (Apache + mod_headers)
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html)?$">
+    Header set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=\"describedby\", <https://fermedutempspaysages.fr/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </FilesMatch>
+  <Files "creation-amenagement.html">
+    Header set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=\"describedby\", <https://fermedutempspaysages.fr/creation-amenagement.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </Files>
+  <Files "actualites.html">
+    Header set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=\"describedby\", <https://fermedutempspaysages.fr/actualites.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </Files>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  RewriteCond %{HTTP:Accept} text/markdown [OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown
+  RewriteRule ^$ index.md [L,T=text/markdown]
+
+  RewriteCond %{HTTP:Accept} text/markdown [OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown
+  RewriteRule ^index\.html$ index.md [L,T=text/markdown]
+
+  RewriteCond %{HTTP:Accept} text/markdown [OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown
+  RewriteRule ^creation-amenagement\.html$ creation-amenagement.md [L,T=text/markdown]
+
+  RewriteCond %{HTTP:Accept} text/markdown [OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown
+  RewriteRule ^actualites\.html$ actualites.md [L,T=text/markdown]
+</IfModule>
+
+<FilesMatch "\.md$">
+  <IfModule mod_headers.c>
+    Header set Content-Type "text/markdown; charset=utf-8"
+  </IfModule>
+</FilesMatch>

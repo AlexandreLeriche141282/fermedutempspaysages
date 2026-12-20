@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "2025-03-26",
+  "name": "fermedutempspaysages.fr",
+  "title": "Ferme du Temps Paysages — informations publiques",
+  "version": "1.0.0",
+  "description": "Ressources publiques pour agents et assistants : présentation de l'entreprise paysagiste Ferme du Temps Paysages (Somme, Amiens, Péronne), services, contact et pages Markdown.",
+  "homepage": "https://fermedutempspaysages.fr/",
+  "documentation": "https://fermedutempspaysages.fr/llms.txt",
+  "capabilities": {
+    "tools": {},
+    "resources": {
+      "listChanged": false
+    }
+  },
+  "resources": [
+    {
+      "uri": "https://fermedutempspaysages.fr/llms.txt",
+      "name": "llms.txt",
+      "description": "Résumé du site et liens vers les pages clés",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://fermedutempspaysages.fr/index.md",
+      "name": "Accueil (Markdown)",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://fermedutempspaysages.fr/creation-amenagement.md",
+      "name": "Création & aménagement (Markdown)",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://fermedutempspaysages.fr/actualites.md",
+      "name": "Réalisations (Markdown)",
+      "mimeType": "text/markdown"
+    }
+  ],
+  "contact": {
+    "phone": "+33647866821",
+    "url": "https://fermedutempspaysages.fr/#contact"
+  }
+}

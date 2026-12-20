@@ -1,0 +1,23 @@
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+
+/creation-amenagement.md
+  Content-Type: text/markdown; charset=utf-8
+
+/actualites.md
+  Content-Type: text/markdown; charset=utf-8
+
+/
+  Link: <https://fermedutempspaysages.fr/llms.txt>; rel="describedby", <https://fermedutempspaysages.fr/index.md>; rel="alternate"; type="text/markdown"
+
+/index.html
+  Link: <https://fermedutempspaysages.fr/llms.txt>; rel="describedby", <https://fermedutempspaysages.fr/index.md>; rel="alternate"; type="text/markdown"
+
+/creation-amenagement.html
+  Link: <https://fermedutempspaysages.fr/llms.txt>; rel="describedby", <https://fermedutempspaysages.fr/creation-amenagement.md>; rel="alternate"; type="text/markdown"
+
+/actualites.html
+  Link: <https://fermedutempspaysages.fr/llms.txt>; rel="describedby", <https://fermedutempspaysages.fr/actualites.md>; rel="alternate"; type="text/markdown"

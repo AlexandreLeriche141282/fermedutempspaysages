@@ -37,6 +37,13 @@
     align-items: center;
     justify-content: center;
     padding: 0 30px;
+    box-sizing: border-box;
+
+    @media (max-width: 900px) {
+      align-items: flex-start;
+      padding: 7.5rem 20px 2rem;
+      overflow-y: auto;
+    }
   }
 
   .hero-content {
@@ -50,12 +57,16 @@
       font-size: clamp(2.5rem, 8vw, 5rem);
       font-family: $font3;
       font-weight: 100;
-      line-height: 60px;
+      line-height: 1.15;
       margin-top: 10px;
       color: white;
       opacity: 0;
     transform: translateY(40px);
     animation: headerAnim 1.5s forwards;
+
+      @media (max-width: 900px) {
+        margin-top: 0;
+      }
 
     @keyframes headerAnim {
       to {

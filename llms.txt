@@ -1,0 +1,39 @@
+# Ferme du Temps Paysages
+
+> Entreprise paysagiste à Fresnes-Mazancourt (Somme) : création et aménagement de jardins, entretien, tonte de pelouse, taille de haies, rénovation d'espaces verts. Intervention à Amiens, Péronne et dans la Somme, l'Aisne et l'Oise. Devis gratuit à domicile — 06 47 86 68 21.
+
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+## Contact
+
+- Téléphone : +33 6 47 86 68 21
+- Adresse : 1 rue de Génermont, 80320 Fresnes-Mazancourt, France
+- Site : https://fermedutempspaysages.fr/
+- Facebook : https://www.facebook.com/profile.php?id=61568566966669
+- Instagram : https://www.instagram.com/ferme_du_temps_paysages/
+
+## Pages principales
+
+- [Accueil](https://fermedutempspaysages.fr/index.md) : présentation, services, zone d'intervention, formulaire de contact
+- [Création & aménagement](https://fermedutempspaysages.fr/creation-amenagement.md) : massifs, gazon, haies, potager, serre, paillage
+- [Réalisations](https://fermedutempspaysages.fr/actualites.md) : galerie photos de chantiers
+- [Mentions légales](https://fermedutempspaysages.fr/mentions-legales.html)
+- [Politique de confidentialité](https://fermedutempspaysages.fr/politique-confidentialite.html)
+
+## Services (résumé)
+
+- Création de massifs et plantations paysagères
+- Engazonnement, tonte et entretien de pelouses
+- Taille de haies et élagage
+- Entretien saisonnier de jardins
+- Rénovation et reprise de jardins (débroussaillage, remise en état)
+- Aménagement paysager sur mesure (potager, serre, poulailler, paillage)
+
+## Zone d'intervention
+
+Amiens, Péronne, Belloy-en-Santerre, Albert, Roye, Ham, Montdidier et l'ensemble de la Somme ; extensions en Aisne et Oise.
+
+## Fichiers pour agents
+
+- llms.txt (ce fichier) : https://fermedutempspaysages.fr/llms.txt
+- Carte MCP (informations publiques) : https://fermedutempspaysages.fr/.well-known/mcp/server-card.json

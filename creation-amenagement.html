@@ -16,6 +16,8 @@
     <!-- Titre SEO optimisé -->
     <title>Aménagement paysager & création de jardin à Amiens, Péronne – Ferme du Temps Paysages</title>
     <link rel="canonical" href="https://fermedutempspaysages.fr/creation-amenagement.html">
+    <link rel="describedby" href="https://fermedutempspaysages.fr/llms.txt">
+    <link rel="alternate" type="text/markdown" href="https://fermedutempspaysages.fr/creation-amenagement.md" title="Contenu en Markdown">
     <meta name="description" content="Aménagement paysager et aménagement extérieur à Amiens, Péronne et dans la Somme : jardin paysager, massifs, engazonnement, plantation de haies et d'arbres. Devis gratuit au 06 47 86 68 21.">
     <meta name="google-site-verification" content="kNGtJCQJ_jKbEWdKhOomIL0cGskL-bPsmNof4g0ToiQ" />
     <!-- Keywords locaux -->
@@ -43,7 +45,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     
     <!-- CSS et FontAwesome -->
-    <link rel="stylesheet" href="./assets/styles/index.css?v=6.2">
+    <link rel="stylesheet" href="./assets/styles/index.css?v=6.4">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
     <!-- EmailJS -->
@@ -54,31 +56,55 @@
         })();
     </script>
     
-    <!-- JSON-LD Schema.org LocalBusiness -->
+    <!-- JSON-LD Schema.org -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Ferme du Temps Paysages",
-        "description": "Paysagiste à Amiens et Péronne (Somme)",
-        "url": "https://fermedutempspaysages.fr",
-        "telephone": "+33647866821",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1 rue de Génermont",
-            "addressLocality": "Fresnes-Mazancourt",
-            "addressRegion": "Somme",
-            "postalCode": "80320",
-            "addressCountry": "FR"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 49.8406,
-            "longitude": 2.8679
-        },
-        "areaServed": ["Amiens", "Péronne", "Saint-Quentin", "Somme"],
-        "serviceType": ["Création de jardins", "Entretien paysager", "Tonte gazon", "Préparation potagers"],
-        "openingHours": "Mo-Fr 08:00-19:00"
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://fermedutempspaysages.fr/creation-amenagement.html#webpage",
+                "url": "https://fermedutempspaysages.fr/creation-amenagement.html",
+                "name": "Aménagement paysager & création de jardin",
+                "description": "Massifs, engazonnement, haies, potager, serre et aménagement extérieur en Somme.",
+                "inLanguage": "fr-FR",
+                "isPartOf": { "@id": "https://fermedutempspaysages.fr/#website" },
+                "about": { "@id": "https://fermedutempspaysages.fr/#business" },
+                "primaryImageOfPage": "https://fermedutempspaysages.fr/assets/img/img-header2.webp"
+            },
+            {
+                "@type": "Service",
+                "name": "Aménagement paysager et création de jardin",
+                "provider": { "@id": "https://fermedutempspaysages.fr/#business" },
+                "areaServed": { "@type": "AdministrativeArea", "name": "Somme" },
+                "serviceType": "Aménagement paysager",
+                "url": "https://fermedutempspaysages.fr/creation-amenagement.html"
+            },
+            {
+                "@type": "LocalBusiness",
+                "@id": "https://fermedutempspaysages.fr/#business",
+                "name": "Ferme du Temps Paysages",
+                "url": "https://fermedutempspaysages.fr/",
+                "telephone": "+33647866821",
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61568566966669",
+                    "https://www.instagram.com/ferme_du_temps_paysages/"
+                ],
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "1 rue de Génermont",
+                    "addressLocality": "Fresnes-Mazancourt",
+                    "postalCode": "80320",
+                    "addressCountry": "FR"
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://fermedutempspaysages.fr/#website",
+                "url": "https://fermedutempspaysages.fr/",
+                "name": "Ferme du Temps Paysages"
+            }
+        ]
     }
     </script>
 </head>
@@ -108,9 +134,9 @@
             <li><a href="./creation-amenagement.html" class="link3">CRÉATION & AMÉNAGEMENT </a></li>
             <li><a href="./index.html#taille-haies" class="link4">taille de haies</a></li>
             <li><a href="./index.html#entretien" class="link5">entretiens</a></li>
-            <li><a href="./index.html#renovation" class="link5">rénovation / reprise de jardins</a></li>
-            <li><a href="./index.html#contact" class="link6">Nous contacter</a></li>
-            <li><a href="./actualites.html" class="link7">réalisations</a></li>
+            <li><a href="./index.html#renovation" class="link6">rénovation / reprise de jardins</a></li>
+            <li><a href="./index.html#contact" class="link7">Nous contacter</a></li>
+            <li><a href="./actualites.html" class="link8">réalisations</a></li>
             <li>
               <a href="https://www.facebook.com/profile.php?id=61568566966669" 
                  target="_blank" 
@@ -361,7 +387,7 @@
                     </div>
                 </div>
 
-                <form class="contact-form fade-in-up" id="contactForm">
+                <form class="contact-form fade-in-up" id="contactForm" toolname="contact_ferme_du_temps_paysages" tooldescription="Envoyer une demande de devis ou de contact à Ferme du Temps Paysages, paysagiste en Somme (Amiens, Péronne).">
                     
                     
                     <div class="error-message" id="errorMessage">
@@ -439,12 +465,15 @@
     <div class="footer-navigation">
       <h3>Nos services dans la Somme et alentours</h3>
       <ul>
+        <li><a href="./index.html#a-propos">À propos</a></li>
         <li><a href="#massifs">Création de massifs</a></li>
-        <li><a href="#taille-haies">Taille de haies</a></li>
-        <li><a href="#entretien">Entretien de jardins</a></li>
-        <li><a href="#renovation">Rénovation de jardins</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="./index.html#taille-haies">Taille de haies</a></li>
+        <li><a href="./index.html#entretien">Entretien de jardins</a></li>
+        <li><a href="./index.html#renovation">Rénovation de jardins</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
         <li><a href="./actualites.html">Réalisations</a></li>
+        <li><a href="./mentions-legales.html">Mentions légales</a></li>
+        <li><a href="./politique-confidentialite.html">Politique de confidentialité</a></li>
       </ul>
     </div>
 
@@ -511,6 +540,7 @@
   </div>
 </div>
 <div class="green-top-line"></div>
+<script src="./assets/js/agent-readiness.js?v=1.0" defer></script>
 <script src="./index.js?v=1.4"></script>
 </body>
 </html>

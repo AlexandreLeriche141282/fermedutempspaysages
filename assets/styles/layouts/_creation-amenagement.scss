@@ -124,6 +124,12 @@
     color: #2e7d32;
   }
 
+  p {
+    max-width: 52rem;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+  }
+
   ul {
     display: flex;
     flex-wrap: wrap;
