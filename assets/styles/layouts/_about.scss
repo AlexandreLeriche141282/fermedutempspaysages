@@ -1,0 +1,110 @@
+.about-body {
+  background-color: #f3f2eb;
+  padding-top: 130px;
+}
+
+.about-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3.5rem;
+
+  .about-hero {
+    text-align: center;
+    margin-bottom: 1.75rem;
+
+    h1 {
+      margin: 0;
+      font-family: $font3;
+      font-weight: 100;
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.2;
+      color: $Color5;
+    }
+
+    .svg-separator {
+      padding-top: 0.4rem;
+
+      img {
+        width: 80px;
+      }
+    }
+  }
+
+  .about-card {
+    background: white;
+    border-radius: 0 28px 0 0;
+    border-left: 4px solid $Color4;
+    box-shadow: 0 8px 24px rgba(56, 45, 94, 0.06);
+    padding: 1.5rem 1.4rem 1.35rem;
+    margin-bottom: 1.25rem;
+
+    h2 {
+      margin: 0 0 1rem;
+      font-family: $font3;
+      font-weight: 100;
+      font-size: clamp(1.35rem, 3vw, 1.7rem);
+      color: $Color2;
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+      font-size: 1.02rem;
+      line-height: 1.65;
+      color: #444;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    a {
+      color: #2e7d32;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+
+      &:hover {
+        color: $Color3;
+      }
+    }
+  }
+
+  .about-identity {
+    margin: 0 0 1.1rem;
+
+    div {
+      display: grid;
+      grid-template-columns: 9.5rem 1fr;
+      gap: 0.4rem 1rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid #eceae2;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    dt {
+      margin: 0;
+      font-weight: 600;
+      color: $Color2;
+    }
+
+    dd {
+      margin: 0;
+      color: #444;
+    }
+  }
+
+  .about-links {
+    margin-top: 0.4rem;
+  }
+
+  @media (max-width: 600px) {
+    padding: 1rem 1rem 3rem;
+
+    .about-identity div {
+      grid-template-columns: 1fr;
+      gap: 0.15rem;
+    }
+  }
+}

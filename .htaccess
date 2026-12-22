@@ -1,34 +1,46 @@
-# Agent-friendly: Link headers + Markdown alternates (Apache + mod_headers)
+DirectoryIndex index.html
+
+AddType text/markdown .md
+AddCharset UTF-8 .md .txt .json
+
 <IfModule mod_headers.c>
-  <FilesMatch "^(index\.html)?$">
-    Header set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=\"describedby\", <https://fermedutempspaysages.fr/index.md>; rel=\"alternate\"; type=\"text/markdown\""
-  </FilesMatch>
-  <Files "creation-amenagement.html">
-    Header set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=\"describedby\", <https://fermedutempspaysages.fr/creation-amenagement.md>; rel=\"alternate\"; type=\"text/markdown\""
-  </Files>
-  <Files "actualites.html">
-    Header set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=\"describedby\", <https://fermedutempspaysages.fr/actualites.md>; rel=\"alternate\"; type=\"text/markdown\""
-  </Files>
+  Header always set Link "<https://fermedutempspaysages.fr/llms.txt>; rel=describedby, <https://fermedutempspaysages.fr/index.md>; rel=alternate; type=text/markdown, <https://fermedutempspaysages.fr/.well-known/mcp/server-card.json>; rel=service-desc"
+  Header always set Vary "Accept"
 </IfModule>
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  RewriteCond %{HTTP:Accept} text/markdown [OR]
-  RewriteCond %{HTTP:Accept} text/x-markdown
-  RewriteRule ^$ index.md [L,T=text/markdown]
+  RewriteRule ^about/?$ /about.html [L]
+  RewriteRule ^a-propos/?$ /about.html [L]
+  RewriteRule ^contact/?$ /contact.html [L]
+  RewriteRule ^privacy/?$ /politique-confidentialite.html [L]
+  RewriteRule ^mcp/?$ /mcp/index.php [L]
+  RewriteRule ^mcp/server-card/?$ /.well-known/mcp/server-card.json [L]
 
-  RewriteCond %{HTTP:Accept} text/markdown [OR]
-  RewriteCond %{HTTP:Accept} text/x-markdown
-  RewriteRule ^index\.html$ index.md [L,T=text/markdown]
+  RewriteCond %{HTTP:Accept} text/markdown [NC,OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown [NC]
+  RewriteRule ^$ /index.md [L]
 
-  RewriteCond %{HTTP:Accept} text/markdown [OR]
-  RewriteCond %{HTTP:Accept} text/x-markdown
-  RewriteRule ^creation-amenagement\.html$ creation-amenagement.md [L,T=text/markdown]
+  RewriteCond %{HTTP:Accept} text/markdown [NC,OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown [NC]
+  RewriteRule ^index\.html$ /index.md [L]
 
-  RewriteCond %{HTTP:Accept} text/markdown [OR]
-  RewriteCond %{HTTP:Accept} text/x-markdown
-  RewriteRule ^actualites\.html$ actualites.md [L,T=text/markdown]
+  RewriteCond %{HTTP:Accept} text/markdown [NC,OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown [NC]
+  RewriteRule ^creation-amenagement\.html$ /creation-amenagement.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC,OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown [NC]
+  RewriteRule ^actualites\.html$ /actualites.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC,OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown [NC]
+  RewriteRule ^about(\.html)?/?$ /about.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC,OR]
+  RewriteCond %{HTTP:Accept} text/x-markdown [NC]
+  RewriteRule ^contact(\.html)?/?$ /contact.md [L]
 </IfModule>
 
 <FilesMatch "\.md$">
@@ -36,3 +48,18 @@
     Header set Content-Type "text/markdown; charset=utf-8"
   </IfModule>
 </FilesMatch>
+
+<Files "server-card.json">
+  <IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, OPTIONS"
+    Header set Content-Type "application/json; charset=utf-8"
+  </IfModule>
+</Files>
+
+<Files "robots.txt">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "no-cache, max-age=0, must-revalidate"
+    Header set Pragma "no-cache"
+  </IfModule>
+</Files>

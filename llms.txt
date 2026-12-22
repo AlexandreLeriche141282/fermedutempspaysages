@@ -15,6 +15,8 @@ Content-Signal: search=yes, ai-input=yes, ai-train=no
 ## Pages principales
 
 - [Accueil](https://fermedutempspaysages.fr/index.md) : présentation, services, zone d'intervention, formulaire de contact
+- [À propos](https://fermedutempspaysages.fr/about.md) : identité de l'entreprise
+- [Contact](https://fermedutempspaysages.fr/contact.md) : téléphone, adresse, devis
 - [Création & aménagement](https://fermedutempspaysages.fr/creation-amenagement.md) : massifs, gazon, haies, potager, serre, paillage
 - [Réalisations](https://fermedutempspaysages.fr/actualites.md) : galerie photos de chantiers
 - [Mentions légales](https://fermedutempspaysages.fr/mentions-legales.html)
@@ -37,3 +39,4 @@ Amiens, Péronne, Belloy-en-Santerre, Albert, Roye, Ham, Montdidier et l'ensembl
 
 - llms.txt (ce fichier) : https://fermedutempspaysages.fr/llms.txt
 - Carte MCP (informations publiques) : https://fermedutempspaysages.fr/.well-known/mcp/server-card.json
+- Endpoint MCP : https://fermedutempspaysages.fr/mcp

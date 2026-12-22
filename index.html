@@ -47,7 +47,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     
     <!-- CSS et FontAwesome -->
-    <link rel="stylesheet" href="./assets/styles/index.css?v=6.4">
+    <link rel="stylesheet" href="./assets/styles/index.css?v=6.6">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
     <!-- EmailJS -->
@@ -64,13 +64,36 @@
         "@context": "https://schema.org",
         "@graph": [
             {
+                "@type": "Organization",
+                "@id": "https://fermedutempspaysages.fr/#organization",
+                "name": "Ferme du Temps Paysages",
+                "url": "https://fermedutempspaysages.fr/",
+                "logo": "https://fermedutempspaysages.fr/assets/img/Logo-fond-beige.jpg",
+                "email": "augustingarmier@gmail.com",
+                "telephone": "+33647866821",
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61568566966669",
+                    "https://www.instagram.com/ferme_du_temps_paysages/",
+                    "https://www.ricopaysage.fr/paysagiste-fresnes-mazancourt-80320/artisans/ferme-du-temps-paysages",
+                    "https://www.cylex-locale.fr/entreprises/ferme-du-temps-paysages-34677377.html"
+                ],
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "+33647866821",
+                    "email": "augustingarmier@gmail.com",
+                    "contactType": "customer service",
+                    "areaServed": "FR",
+                    "availableLanguage": "French"
+                }
+            },
+            {
                 "@type": "WebSite",
                 "@id": "https://fermedutempspaysages.fr/#website",
                 "url": "https://fermedutempspaysages.fr/",
                 "name": "Ferme du Temps Paysages",
                 "description": "Paysagiste à Amiens, Péronne et dans la Somme — création, entretien et rénovation de jardins.",
                 "inLanguage": "fr-FR",
-                "publisher": { "@id": "https://fermedutempspaysages.fr/#business" }
+                "publisher": { "@id": "https://fermedutempspaysages.fr/#organization" }
             },
             {
                 "@type": "LocalBusiness",
@@ -81,7 +104,9 @@
                 "image": "https://fermedutempspaysages.fr/assets/img/Logo-fond-beige.jpg",
                 "logo": "https://fermedutempspaysages.fr/assets/img/Logo-fond-beige.jpg",
                 "telephone": "+33647866821",
+                "email": "augustingarmier@gmail.com",
                 "priceRange": "€€",
+                "parentOrganization": { "@id": "https://fermedutempspaysages.fr/#organization" },
                 "address": {
                     "@type": "PostalAddress",
                     "streetAddress": "1 rue de Génermont",
@@ -102,20 +127,21 @@
                 ],
                 "sameAs": [
                     "https://www.facebook.com/profile.php?id=61568566966669",
-                    "https://www.instagram.com/ferme_du_temps_paysages/"
+                    "https://www.instagram.com/ferme_du_temps_paysages/",
+                    "https://www.ricopaysage.fr/paysagiste-fresnes-mazancourt-80320/artisans/ferme-du-temps-paysages",
+                    "https://www.cylex-locale.fr/entreprises/ferme-du-temps-paysages-34677377.html"
                 ],
-                "openingHours": "Mo-Fr 08:00-19:00",
-                "hasOfferCatalog": {
-                    "@type": "OfferCatalog",
-                    "name": "Services paysagers",
-                    "itemListElement": [
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Création de massifs et plantations", "provider": { "@id": "https://fermedutempspaysages.fr/#business" } } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taille de haies et élagage", "provider": { "@id": "https://fermedutempspaysages.fr/#business" } } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Entretien et tonte de pelouse", "provider": { "@id": "https://fermedutempspaysages.fr/#business" } } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rénovation et reprise de jardins", "provider": { "@id": "https://fermedutempspaysages.fr/#business" } } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aménagement paysager", "url": "https://fermedutempspaysages.fr/creation-amenagement.html", "provider": { "@id": "https://fermedutempspaysages.fr/#business" } } }
-                    ]
-                }
+                "openingHours": "Mo-Fr 08:00-19:00"
+            },
+            {
+                "@type": "Service",
+                "@id": "https://fermedutempspaysages.fr/#service-paysagiste",
+                "name": "Création, entretien et rénovation de jardins",
+                "serviceType": "Paysagiste",
+                "description": "Création de massifs, taille de haies, entretien de jardins, tonte et rénovation d'espaces verts.",
+                "provider": { "@id": "https://fermedutempspaysages.fr/#business" },
+                "areaServed": { "@type": "AdministrativeArea", "name": "Somme" },
+                "url": "https://fermedutempspaysages.fr/"
             },
             {
                 "@type": "FAQPage",
@@ -129,12 +155,12 @@
                     {
                         "@type": "Question",
                         "name": "Quelles communes desservez-vous ?",
-                        "acceptedAnswer": { "@type": "Answer", "text": "Intervention à Amiens, Péronne et dans toute la Somme, ainsi qu'en Aisne et Oise, depuis Fresnes-Mazancourt." }
+                        "acceptedAnswer": { "@type": "Answer", "text": "Intervention à Amiens, Péronne et dans toute la Somme, ainsi que dans l'Aisne et l'Oise, depuis Fresnes-Mazancourt." }
                     },
                     {
                         "@type": "Question",
                         "name": "Comment vous contacter ?",
-                        "acceptedAnswer": { "@type": "Answer", "text": "Par téléphone au 06 47 86 68 21 ou via le formulaire de contact sur https://fermedutempspaysages.fr/#contact." }
+                        "acceptedAnswer": { "@type": "Answer", "text": "Par téléphone au 06 47 86 68 21, par e-mail à augustingarmier@gmail.com, ou via la page contact https://fermedutempspaysages.fr/contact." }
                     },
                     {
                         "@type": "Question",
@@ -170,11 +196,12 @@
 
           <ul>
             <li><a href="./index.html" class="link1">Accueil</a></li>
+            <li><a href="./about.html" class="link2">À propos</a></li>
             <li><a href="./creation-amenagement.html" class="link3">CRÉATION & AMÉNAGEMENT </a></li>
             <li><a href="#taille-haies" class="link4">taille de haies</a></li>
             <li><a href="#entretien" class="link5">entretiens</a></li>
             <li><a href="#renovation" class="link6">rénovation / reprise de jardins</a></li>
-            <li><a href="./index.html#contact" class="link7">Nous contacter</a></li>
+            <li><a href="./contact.html" class="link7">Nous contacter</a></li>
             <li><a href="./actualites.html" class="link8">réalisations</a></li>
             <li>
               <a href="https://www.facebook.com/profile.php?id=61568566966669" 
@@ -205,7 +232,7 @@
             <p>Entreprise de paysage et d'espaces verts basée à Fresnes-Mazancourt — intervention à Amiens, Péronne et alentours</p>
 
             <div class="cta-buttons">
-              <a href="#contact" class="btn-cta">Devis gratuit</a>
+              <a href="./contact.html" class="btn-cta">Devis gratuit</a>
               <a href="tel:0647866821" class="btn-cta secondary">06 47 86 68 21</a>
             </div>
 
@@ -271,7 +298,7 @@
             <li><a href="#renovation" title="Méthodes écologiques"> <i class="fa-brands fa-pagelines"></i> Rénovation/reprise de jardins</a></li>
           </ul>
           <div class="btn-container">
-            <a href="#contact" class="btn-devis">Demander un devis</a>
+            <a href="./contact.html" class="btn-devis">Demander un devis</a>
           </div>
         </div>
         <div class="photo-prestations fade-in-right">
@@ -524,6 +551,33 @@
 </section>
 
 
+  <section class="faq-section" id="faq">
+    <div class="faq-container">
+      <h2>Questions fréquentes</h2>
+      <div class="svg-separator">
+        <img src="./assets/img/symbole-vert-h2.svg" alt="Séparateur décoratif" />
+      </div>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Proposez-vous un devis gratuit&nbsp;?</h3>
+          <p>Oui. Ferme du Temps Paysages propose un devis gratuit à domicile dans la Somme et les zones voisines, après échange sur votre projet.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Quelles communes desservez-vous&nbsp;?</h3>
+          <p>Intervention à Amiens, Péronne et dans toute la Somme, ainsi que dans l'Aisne et l'Oise, depuis Fresnes-Mazancourt.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Comment vous contacter&nbsp;?</h3>
+          <p>Par téléphone au <a href="tel:+33647866821">06 47 86 68 21</a>, par e-mail à <a href="mailto:augustingarmier@gmail.com">augustingarmier@gmail.com</a>, ou via la <a href="./contact.html">page contact</a>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Quels types de travaux réalisez-vous&nbsp;?</h3>
+          <p>Création de massifs, taille de haies, entretien et tonte, rénovation de jardins, débroussaillage et aménagement paysager complet.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="contact-section" id="contact">
         <div class="container-contact">
             <div class="contact-header fade-in-up">
@@ -579,33 +633,33 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label for="prenom">Prénom <span class="required">*</span></label>
-                            <input type="text" id="prenom" name="prenom" required>
+                            <input type="text" id="prenom" name="prenom" required toolparamdescription="Prénom du client">
                         </div>
                         <div class="form-group">
                             <label for="nom">Nom <span class="required">*</span></label>
-                            <input type="text" id="nom" name="nom" required>
+                            <input type="text" id="nom" name="nom" required toolparamdescription="Nom du client">
                         </div>
                     </div>
 
                     <div class="form-row">
                         <div class="form-group">
                             <label for="email">Email <span class="required">*</span></label>
-                            <input type="email" id="email" name="email" required>
+                            <input type="email" id="email" name="email" required toolparamdescription="Adresse e-mail du client">
                         </div>
                         <div class="form-group">
                             <label for="telephone">Téléphone</label>
-                            <input type="tel" id="telephone" name="telephone">
+                            <input type="tel" id="telephone" name="telephone" toolparamdescription="Numéro de téléphone du client">
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="ville">Ville</label>
-                        <input type="text" id="ville" name="ville" placeholder="Amiens, Péronne, etc.">
+                        <input type="text" id="ville" name="ville" placeholder="Amiens, Péronne, etc." toolparamdescription="Ville ou commune du chantier">
                     </div>
 
                     <div class="form-group">
                         <label for="service">Service demandé</label>
-                        <select id="service" name="service">
+                        <select id="service" name="service" toolparamdescription="Service paysager demandé">
                             <option value="">Sélectionnez un service</option>
                             <option value="creation-massifs">Création de massifs</option>
                             <option value="taille-haies">Taille de haies / Élagage</option>
@@ -618,7 +672,7 @@
 
                     <div class="form-group">
                         <label for="message">Message <span class="required">*</span></label>
-                        <textarea id="message" name="message" required placeholder="Décrivez votre projet de jardinage..."></textarea>
+                        <textarea id="message" name="message" required placeholder="Décrivez votre projet de jardinage..." toolparamdescription="Description du projet ou de la demande"></textarea>
                     </div>
 
                     <button type="submit" class="submit-btn">
@@ -647,12 +701,12 @@
     <div class="footer-navigation">
       <h3>Nos services dans la Somme et alentours</h3>
       <ul>
-        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="./about.html">À propos</a></li>
         <li><a href="#massifs">Création de massifs</a></li>
         <li><a href="#taille-haies">Taille de haies</a></li>
         <li><a href="#entretien">Entretien de jardins</a></li>
         <li><a href="#renovation">Rénovation de jardins</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="./contact.html">Contact</a></li>
         <li><a href="./creation-amenagement.html">Création &amp; aménagement</a></li>
         <li><a href="./actualites.html">Réalisations</a></li>
         <li><a href="./mentions-legales.html">Mentions légales</a></li>
@@ -684,6 +738,8 @@
   </div>
 
   <div class="footer-legal">
+    <a href="./about.html">À propos</a> |
+    <a href="./contact.html">Contact</a> |
     <a href="mentions-legales.html">Mentions légales</a> | 
     <a href="politique-confidentialite.html">Politique de confidentialité</a>
   </div>
@@ -723,7 +779,34 @@
   </div>
 </div>
 <div class="green-top-line"></div>
-<script src="./assets/js/agent-readiness.js?v=1.0" defer></script>
+<script>
+(function () {
+  function registerTool() {
+    var mc = window.toolManager || document.modelContext || navigator.modelContext;
+    if (!mc || typeof mc.registerTool !== "function") return;
+    mc.registerTool({
+      name: "contact_ferme_du_temps_paysages",
+      description: "Préparer une demande de devis ou de contact pour Ferme du Temps Paysages, paysagiste en Somme.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          message: { type: "string", description: "Description du projet ou de la demande" }
+        },
+        required: ["message"]
+      },
+      execute: function () {
+        var form = document.getElementById("contactForm");
+        if (form) form.scrollIntoView({ behavior: "smooth", block: "start" });
+        location.hash = "contact";
+        return { content: [{ type: "text", text: "Formulaire de contact affiché. Téléphone : 06 47 86 68 21." }] };
+      }
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", registerTool);
+  else registerTool();
+})();
+</script>
+<script src="./assets/js/agent-readiness.js?v=1.1"></script>
 <script src="./index.js?v=1.4"></script>
 </body>
 </html>

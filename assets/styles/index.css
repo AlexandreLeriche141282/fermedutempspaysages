@@ -427,7 +427,7 @@ nav .navContainer ul li a:hover {
   transition: background-color 0.3s ease;
 }
 .hero-section .hero-content .cta-buttons .btn-cta:hover {
-  background-color: rgb(99.6078431373%, 71.9120038259%, 0%);
+  background-color: darken(rgb(255, 198, 50), 10%);
 }
 .hero-section .hero-content .cta-buttons .btn-cta.secondary {
   background-color: transparent;
@@ -1282,6 +1282,71 @@ nav .navContainer ul li a:hover {
   }
 }
 
+.faq-section {
+  background-color: #f3f2eb;
+  padding: 4.5rem 1.5rem 4rem;
+}
+.faq-section .faq-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.faq-section h2 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-family: PlayfairDisplay, serif;
+  font-weight: 100;
+  color: #747474;
+}
+.faq-section .svg-separator {
+  padding-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.faq-section .svg-separator img {
+  width: 80px;
+}
+.faq-section .faq-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+@media (min-width: 800px) {
+  .faq-section .faq-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+.faq-section .faq-item {
+  background: white;
+  border-radius: 0 28px 0 0;
+  padding: 1.5rem 1.4rem 1.4rem;
+  border-left: 4px solid #C0D047;
+  box-shadow: 0 8px 24px rgba(56, 45, 94, 0.06);
+}
+.faq-section .faq-item h3 {
+  margin: 0 0 0.7rem;
+  font-style: normal;
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  line-height: 1.35;
+  color: rgb(56, 45, 94);
+  font-weight: 600;
+  text-wrap: pretty;
+}
+.faq-section .faq-item p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #444;
+}
+.faq-section .faq-item a {
+  color: #2e7d32;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.faq-section .faq-item a:hover {
+  color: #FD8000;
+}
+
 :root {
   --color4: #2e7d32;
   --font2: 'Georgia', serif;
@@ -1331,8 +1396,9 @@ nav .navContainer ul li a:hover {
   text-align: center;
   margin-bottom: 3rem;
 }
+.contact-section .container-contact .contact-header h1,
 .contact-section .container-contact .contact-header h2 {
-  font-size: clamp(3rem, 4vw, 4rem);
+  font-size: clamp(2rem, 4vw, 3.4rem);
   margin-bottom: 1rem;
   color: var(--color4);
   font-weight: 100;
@@ -1351,6 +1417,7 @@ nav .navContainer ul li a:hover {
   height: auto;
 }
 .contact-section .container-contact .contact-content {
+  display: flex;
   flex-wrap: wrap;
   gap: 3rem;
   align-items: flex-start;
@@ -1493,6 +1560,61 @@ nav .navContainer ul li a:hover {
   .contact-section .container-contact .form-row {
     flex-direction: column;
     gap: 0;
+  }
+}
+
+.contact-body {
+  background-color: #f3f2eb;
+  padding-top: 130px;
+}
+.contact-body .contact-section {
+  background: transparent;
+  padding-top: 1.5rem;
+}
+.contact-body .contact-section .container-contact .contact-header h1 {
+  font-family: PlayfairDisplay, serif;
+  color: #747474;
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  line-height: 1.2;
+  font-weight: 100;
+}
+.contact-body .contact-section .container-contact .contact-header .svg-separator img {
+  width: 80px;
+}
+.contact-body .contact-header .contact-intro {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: left;
+  background: white;
+  border-radius: 0 28px 0 0;
+  border-left: 4px solid #C0D047;
+  box-shadow: 0 8px 24px rgba(56, 45, 94, 0.06);
+  padding: 1.4rem 1.35rem 1.2rem;
+}
+.contact-body .contact-header .contact-intro p {
+  margin: 0 0 0.8rem;
+  font-weight: 400;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #444;
+}
+.contact-body .contact-header .contact-intro p:last-child {
+  margin-bottom: 0;
+}
+.contact-body .contact-header .contact-intro a {
+  color: #2e7d32;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.contact-body .contact-header .contact-intro a:hover {
+  color: #FD8000;
+}
+@media (max-width: 600px) {
+  .contact-body {
+    padding-top: 110px;
+  }
+  .contact-body .contact-header .contact-intro {
+    padding: 1.15rem 1.05rem 1rem;
   }
 }
 
@@ -1748,6 +1870,101 @@ nav .navContainer ul li a:hover {
   }
   .credit-section .credit-gallery .credit-logo {
     height: 100px;
+  }
+}
+
+.about-body {
+  background-color: #f3f2eb;
+  padding-top: 130px;
+}
+
+.about-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3.5rem;
+}
+.about-page .about-hero {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+.about-page .about-hero h1 {
+  margin: 0;
+  font-family: PlayfairDisplay, serif;
+  font-weight: 100;
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  line-height: 1.2;
+  color: #747474;
+}
+.about-page .about-hero .svg-separator {
+  padding-top: 0.4rem;
+}
+.about-page .about-hero .svg-separator img {
+  width: 80px;
+}
+.about-page .about-card {
+  background: white;
+  border-radius: 0 28px 0 0;
+  border-left: 4px solid #C0D047;
+  box-shadow: 0 8px 24px rgba(56, 45, 94, 0.06);
+  padding: 1.5rem 1.4rem 1.35rem;
+  margin-bottom: 1.25rem;
+}
+.about-page .about-card h2 {
+  margin: 0 0 1rem;
+  font-family: PlayfairDisplay, serif;
+  font-weight: 100;
+  font-size: clamp(1.35rem, 3vw, 1.7rem);
+  color: rgb(56, 45, 94);
+}
+.about-page .about-card p {
+  margin: 0 0 0.85rem;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #444;
+}
+.about-page .about-card p:last-child {
+  margin-bottom: 0;
+}
+.about-page .about-card a {
+  color: #2e7d32;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.about-page .about-card a:hover {
+  color: #FD8000;
+}
+.about-page .about-identity {
+  margin: 0 0 1.1rem;
+}
+.about-page .about-identity div {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 0.4rem 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #eceae2;
+}
+.about-page .about-identity div:last-child {
+  border-bottom: 0;
+}
+.about-page .about-identity dt {
+  margin: 0;
+  font-weight: 600;
+  color: rgb(56, 45, 94);
+}
+.about-page .about-identity dd {
+  margin: 0;
+  color: #444;
+}
+.about-page .about-links {
+  margin-top: 0.4rem;
+}
+@media (max-width: 600px) {
+  .about-page {
+    padding: 1rem 1rem 3rem;
+  }
+  .about-page .about-identity div {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
   }
 }
 
@@ -2299,7 +2516,7 @@ a:hover, a:focus {
   transition: background 0.25s ease;
 }
 .realisations-cta .btn-devis:hover {
-  background: rgb(67.935828877%, 74.4059078177%, 19.0058568882%);
+  background: darken(#C0D047, 8%);
   color: white;
 }
 
@@ -2317,3 +2534,5 @@ a:hover, a:focus {
 .realisations-guide strong {
   color: #2e7d32;
 }
+
+/*# sourceMappingURL=index.css.map */

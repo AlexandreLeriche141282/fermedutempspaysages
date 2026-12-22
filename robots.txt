@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Usage: search=y, ai-use=y, train-ai=n
 
 Sitemap: https://fermedutempspaysages.fr/sitemap.xml

@@ -29,7 +29,8 @@ Somme (Amiens, Péronne, et communes environnantes), Aisne et Oise.
 
 ## Contact
 
-Formulaire et section contact sur la version HTML : https://fermedutempspaysages.fr/#contact
+Page contact : https://fermedutempspaysages.fr/contact
+À propos : https://fermedutempspaysages.fr/about
 
 ## Informations légales
 

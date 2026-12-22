@@ -1,42 +1,47 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "schemaVersion": "2025-03-26",
-  "name": "fermedutempspaysages.fr",
-  "title": "Ferme du Temps Paysages — informations publiques",
+  "name": "fr.fermedutempspaysages/paysagiste",
+  "title": "Ferme du Temps Paysages",
   "version": "1.0.0",
-  "description": "Ressources publiques pour agents et assistants : présentation de l'entreprise paysagiste Ferme du Temps Paysages (Somme, Amiens, Péronne), services, contact et pages Markdown.",
+  "description": "Informations publiques et outils de contact pour Ferme du Temps Paysages.",
+  "protocolVersion": "2025-06-18",
   "homepage": "https://fermedutempspaysages.fr/",
+  "websiteUrl": "https://fermedutempspaysages.fr/",
   "documentation": "https://fermedutempspaysages.fr/llms.txt",
+  "endpoint": "https://fermedutempspaysages.fr/mcp",
+  "url": "https://fermedutempspaysages.fr/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://fermedutempspaysages.fr/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fermedutempspaysages.fr/mcp"
+    }
+  ],
+  "serverInfo": {
+    "name": "fr.fermedutempspaysages/paysagiste",
+    "title": "Ferme du Temps Paysages",
+    "version": "1.0.0"
+  },
   "capabilities": {
     "tools": {},
     "resources": {
       "listChanged": false
     }
   },
-  "resources": [
-    {
-      "uri": "https://fermedutempspaysages.fr/llms.txt",
-      "name": "llms.txt",
-      "description": "Résumé du site et liens vers les pages clés",
-      "mimeType": "text/plain"
-    },
-    {
-      "uri": "https://fermedutempspaysages.fr/index.md",
-      "name": "Accueil (Markdown)",
-      "mimeType": "text/markdown"
-    },
-    {
-      "uri": "https://fermedutempspaysages.fr/creation-amenagement.md",
-      "name": "Création & aménagement (Markdown)",
-      "mimeType": "text/markdown"
-    },
-    {
-      "uri": "https://fermedutempspaysages.fr/actualites.md",
-      "name": "Réalisations (Markdown)",
-      "mimeType": "text/markdown"
-    }
-  ],
+  "auth": {
+    "type": "none",
+    "required": false
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
   "contact": {
     "phone": "+33647866821",
-    "url": "https://fermedutempspaysages.fr/#contact"
+    "url": "https://fermedutempspaysages.fr/contact"
   }
 }
